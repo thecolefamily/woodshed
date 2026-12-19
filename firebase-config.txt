@@ -1,0 +1,1 @@
+# Paste your Firebase web config below this line (README, Part 2). Leave it like this to keep login off.
